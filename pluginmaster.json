@@ -3,9 +3,9 @@
         "Author":  "JusteKal",
         "Name":  "XivMeter",
         "InternalName":  "XivMeter",
-        "AssemblyVersion":  "1.0.0.0",
-        "TestingAssemblyVersion":  "1.0.0.0",
-        "Description":  "Fenêtres de compteur (Dégâts, DPS, Soins, HPS, Dégâts subis, Soins reçus, Soins en excès, Morts), segments par combat + Total, détail par compétence.\n/xm pour afficher ou masquer.",
+        "AssemblyVersion":  "1.1.0.0",
+        "TestingAssemblyVersion":  "1.1.0.0",
+        "Description":  "FR/EN. Thèmes personnalisables. Fenêtres de compteur (Dégâts, DPS, Soins, HPS, Dégâts subis, Soins reçus, Soins en excès, Morts), segments par combat + Total, détail par compétence.\n/xm pour afficher ou masquer.",
         "Punchline":  "Compteur de dégâts et de soins façon Details!.",
         "ApplicableVersion":  "any",
         "RepoUrl":  "https://github.com/JusteKal/XivMeter-Repo",
@@ -22,10 +22,10 @@
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "AcceptsFeedback":  false,
-        "Changelog":  "Première version : compteur de dégâts, DPS, soins, HPS, dégâts subis, soins reçus, soins en excès et morts.",
-        "LastUpdate":  1796321693,
-        "DownloadLinkInstall":  "https://github.com/JusteKal/XivMeter-Repo/releases/download/v1.0.0.0/latest.zip",
-        "DownloadLinkUpdate":  "https://github.com/JusteKal/XivMeter-Repo/releases/download/v1.0.0.0/latest.zip",
-        "DownloadLinkTesting":  "https://github.com/JusteKal/XivMeter-Repo/releases/download/v1.0.0.0/latest.zip"
+        "Changelog":  "Traduction anglaise, 5 thèmes personnalisables, paramètres en onglets, corrections (fenêtres en double, DPS du Total, morts et DoT).\n",
+        "LastUpdate":  1796324187,
+        "DownloadLinkInstall":  "https://github.com/JusteKal/XivMeter-Repo/releases/download/v1.1.0.0/latest.zip",
+        "DownloadLinkUpdate":  "https://github.com/JusteKal/XivMeter-Repo/releases/download/v1.1.0.0/latest.zip",
+        "DownloadLinkTesting":  "https://github.com/JusteKal/XivMeter-Repo/releases/download/v1.1.0.0/latest.zip"
     }
 ]
