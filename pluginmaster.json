@@ -1,0 +1,30 @@
+[
+    {
+        "Author":  "JusteKal",
+        "Name":  "XivMeter",
+        "InternalName":  "XivMeter",
+        "AssemblyVersion":  "1.0.0.0",
+        "TestingAssemblyVersion":  "1.0.0.0",
+        "Description":  "Fenêtres de compteur (Dégâts, DPS, Soins, HPS, Dégâts subis, Soins reçus, Soins en excès, Morts), segments par combat + Total, détail par compétence.\n/xm pour afficher ou masquer.",
+        "Punchline":  "Compteur de dégâts et de soins façon Details!.",
+        "ApplicableVersion":  "any",
+        "RepoUrl":  "https://github.com/JusteKal/XivMeter-Repo",
+        "Tags":  [
+                     "dps",
+                     "meter",
+                     "parser",
+                     "combat"
+                 ],
+        "DalamudApiLevel":  15,
+        "TestingDalamudApiLevel":  15,
+        "LoadPriority":  0,
+        "IsHide":  false,
+        "IsTestingExclusive":  false,
+        "AcceptsFeedback":  false,
+        "Changelog":  "Première version : compteur de dégâts, DPS, soins, HPS, dégâts subis, soins reçus, soins en excès et morts.",
+        "LastUpdate":  1796321510,
+        "DownloadLinkInstall":  "https://github.com/JusteKal/XivMeter-Repo/releases/download/v1.0.0.0/latest.zip",
+        "DownloadLinkUpdate":  "https://github.com/JusteKal/XivMeter-Repo/releases/download/v1.0.0.0/latest.zip",
+        "DownloadLinkTesting":  "https://github.com/JusteKal/XivMeter-Repo/releases/download/v1.0.0.0/latest.zip"
+    }
+]
